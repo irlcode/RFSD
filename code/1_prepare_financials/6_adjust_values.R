@@ -159,7 +159,7 @@ impute(russian_financials_full, "line_4500", c("line_4400", "line_4450", "line_4
 
 ## Simplified statements
 ### Impute
-impute(russian_financials_simple, "line_1600", c("line_1150", "line_1170", "line_1210", "line_1250", "line_1230"))
+impute(russian_financials_simple, "line_1600", c("line_1150", "line_1170", "line_1210", "line_1250", "line_1230", "line_1240"))
 impute(russian_financials_simple, "line_1700", c("line_1300", "line_1410", "line_1450", "line_1510", "line_1520", "line_1550"))
 impute(russian_financials_simple, "line_2200", c("line_2110", "line_2120"))
 impute(russian_financials_simple, "line_2300", c("line_2200", "line_2330", "line_2340", "line_2350"))
